@@ -1,0 +1,12 @@
+Thank you for your generous donation to Hope Foundation NGO.
+
+Your official receipt is attached to this email for your records.
+
+Receipt Number: {!Donation__c.Receipt_Number__c}
+Donation Amount: {!Donation__c.Amount__c}
+Donation Date: {!Donation__c.Donation_Date__c}
+
+If you have any questions, please contact us at donations@hopefoundation.org.
+
+Warm regards,
+Hope Foundation NGO Team

@@ -1,0 +1,10 @@
+{
+  "orgName": "NGO Donation Management Scratch",
+  "edition": "Developer",
+  "features": ["EnableSetPasswordInApi"],
+  "settings": {
+    "lightningExperienceSettings": {
+      "enableS1DesktopEnabled": true
+    }
+  }
+}

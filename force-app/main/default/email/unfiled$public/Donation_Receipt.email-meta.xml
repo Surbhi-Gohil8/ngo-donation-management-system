@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<EmailTemplate xmlns="http://soap.sforce.com/2006/04/metadata">
+    <available>true</available>
+    <description>Email template for donation receipt notifications.</description>
+    <encodingKey>UTF-8</encodingKey>
+    <name>Donation Receipt</name>
+    <style>none</style>
+    <subject>Your Donation Receipt - Hope Foundation NGO</subject>
+    <textOnly>true</textOnly>
+    <relatedEntityType>Donation__c</relatedEntityType>
+    <type>custom</type>
+    <uiType>Aloha</uiType>
+</EmailTemplate>

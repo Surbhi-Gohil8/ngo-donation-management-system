@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Report xmlns="http://soap.sforce.com/2006/04/metadata">
+    <columns>Donor__c.Full_Name__c</columns>
+    <columns>Donor__c.Email__c</columns>
+    <columns>Donor__c.Total_Donated__c</columns>
+    <columns>Donor__c.First_Donation_Date__c</columns>
+    <description>Top donors ranked by total donated amount.</description>
+    <format>Tabular</format>
+    <name>Top 10 Donors</name>
+    <params>
+        <name>co</name>
+        <value>1</value>
+    </params>
+    <reportType>CustomEntity$Donor__c</reportType>
+    <scope>organization</scope>
+    <showDetails>true</showDetails>
+    <sortColumn>Donor__c.Total_Donated__c</sortColumn>
+    <sortOrder>Desc</sortOrder>
+    <timeFrameFilter>
+        <dateColumn>Donor__c.First_Donation_Date__c</dateColumn>
+        <interval>INTERVAL_CUSTOM</interval>
+    </timeFrameFilter>
+</Report>

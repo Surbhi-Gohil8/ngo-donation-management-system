@@ -1,0 +1,81 @@
+<apex:page controller="DonationReceiptController" renderAs="pdf" applyBodyTag="false" showHeader="false" standardStylesheets="false">
+    <html>
+        <head>
+            <style>
+                body { font-family: Arial, Helvetica, sans-serif; color: #1a1a1a; margin: 24px; }
+                .header { border-bottom: 3px solid #0b5cab; padding-bottom: 16px; margin-bottom: 24px; }
+                .logo { width: 120px; height: 60px; border: 2px dashed #ccc; text-align: center; line-height: 60px; color: #888; font-size: 11px; }
+                .title { font-size: 22px; font-weight: bold; color: #0b5cab; }
+                .subtitle { font-size: 12px; color: #555; }
+                table { width: 100%; border-collapse: collapse; margin-top: 16px; }
+                th, td { border: 1px solid #ddd; padding: 10px; text-align: left; font-size: 12px; }
+                th { background-color: #f4f6f9; }
+                .footer { margin-top: 32px; font-size: 11px; color: #444; border-top: 1px solid #ddd; padding-top: 12px; }
+                .amount { font-size: 18px; font-weight: bold; color: #0b5cab; }
+            </style>
+        </head>
+        <body>
+            <div class="header">
+                <table style="border: none;">
+                    <tr>
+                        <td style="border: none; width: 140px;">
+                            <div class="logo">NGO LOGO</div>
+                        </td>
+                        <td style="border: none;">
+                            <div class="title">{!ngoName}</div>
+                            <div class="subtitle">{!$Label.NGO_Receipt_Title}</div>
+                        </td>
+                        <td style="border: none; text-align: right;">
+                            <div class="subtitle">{!$Label.NGO_Receipt_Number_Label}</div>
+                            <div style="font-size: 14px; font-weight: bold;">{!donation.Receipt_Number__c}</div>
+                        </td>
+                    </tr>
+                </table>
+            </div>
+
+            <apex:outputPanel rendered="{!NOT(ISNULL(donation))}">
+                <p>{!$Label.NGO_Receipt_Thank_You}</p>
+                <table>
+                    <tr>
+                        <th>{!$Label.NGO_Receipt_Donor_Label}</th>
+                        <td>{!donor.Full_Name__c}</td>
+                    </tr>
+                    <tr>
+                        <th>{!$Label.NGO_Receipt_Amount_Label}</th>
+                        <td class="amount">
+                            <apex:outputText value="{0, number, currency}">
+                                <apex:param value="{!donation.Amount__c}" />
+                            </apex:outputText>
+                        </td>
+                    </tr>
+                    <tr>
+                        <th>{!$Label.NGO_Receipt_Date_Label}</th>
+                        <td>
+                            <apex:outputText value="{0, date, MMMM d, yyyy}">
+                                <apex:param value="{!donation.Donation_Date__c}" />
+                            </apex:outputText>
+                        </td>
+                    </tr>
+                    <tr>
+                        <th>{!$Label.NGO_Receipt_Campaign_Label}</th>
+                        <td>{!campaign.Campaign_Name__c}</td>
+                    </tr>
+                    <tr>
+                        <th>{!$Label.NGO_Receipt_Payment_Method_Label}</th>
+                        <td>{!donation.Payment_Method__c}</td>
+                    </tr>
+                </table>
+
+                <div class="footer">
+                    <p><strong>{!$Label.NGO_Tax_Exemption_Heading}</strong></p>
+                    <p>{!taxExemptionStatement}</p>
+                    <p>{!$Label.NGO_Receipt_Footer}</p>
+                </div>
+            </apex:outputPanel>
+
+            <apex:outputPanel rendered="{!ISNULL(donation)}">
+                <p>{!$Label.NGO_Receipt_Not_Found}</p>
+            </apex:outputPanel>
+        </body>
+    </html>
+</apex:page>

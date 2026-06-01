@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomLabels xmlns="http://soap.sforce.com/2006/04/metadata">
+    <labels>
+        <fullName>NGO_Name</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>NGO organization display name</shortDescription>
+        <value>Hope Foundation NGO</value>
+    </labels>
+    <labels>
+        <fullName>NGO_Tax_Exemption_Statement</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Tax exemption statement on receipts</shortDescription>
+        <value>Your donation is tax-deductible to the extent allowed by law. Our tax-exempt ID is 12-3456789. Please retain this receipt for your records.</value>
+    </labels>
+    <labels>
+        <fullName>NGO_Tax_Exemption_Heading</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Tax exemption section heading</shortDescription>
+        <value>Tax Exemption Notice</value>
+    </labels>
+    <labels>
+        <fullName>NGO_Receipt_Title</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Receipt document title</shortDescription>
+        <value>Official Donation Receipt</value>
+    </labels>
+    <labels>
+        <fullName>NGO_Receipt_Number_Label</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Receipt number label</shortDescription>
+        <value>Receipt Number</value>
+    </labels>
+    <labels>
+        <fullName>NGO_Receipt_Thank_You</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Thank you message on receipt</shortDescription>
+        <value>Thank you for your generous support. This receipt confirms your donation.</value>
+    </labels>
+    <labels>
+        <fullName>NGO_Receipt_Donor_Label</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Donor name label</shortDescription>
+        <value>Donor Name</value>
+    </labels>
+    <labels>
+        <fullName>NGO_Receipt_Amount_Label</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Amount label</shortDescription>
+        <value>Donation Amount</value>
+    </labels>
+    <labels>
+        <fullName>NGO_Receipt_Date_Label</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Date label</shortDescription>
+        <value>Donation Date</value>
+    </labels>
+    <labels>
+        <fullName>NGO_Receipt_Campaign_Label</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Campaign label</shortDescription>
+        <value>Campaign</value>
+    </labels>
+    <labels>
+        <fullName>NGO_Receipt_Payment_Method_Label</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Payment method label</shortDescription>
+        <value>Payment Method</value>
+    </labels>
+    <labels>
+        <fullName>NGO_Receipt_Footer</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Receipt footer text</shortDescription>
+        <value>If you have questions about this receipt, contact donations@hopefoundation.org.</value>
+    </labels>
+    <labels>
+        <fullName>NGO_Receipt_Not_Found</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Receipt not found message</shortDescription>
+        <value>Donation record not found for receipt generation.</value>
+    </labels>
+    <labels>
+        <fullName>NGO_Receipt_Email_Subject</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Receipt email subject</shortDescription>
+        <value>Your Donation Receipt - Hope Foundation NGO</value>
+    </labels>
+    <labels>
+        <fullName>NGO_Receipt_Email_Body</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Receipt email body with merge placeholders</shortDescription>
+        <value>Dear {0}, thank you for your donation. Your receipt number is {1}. The PDF receipt is attached.</value>
+    </labels>
+    <labels>
+        <fullName>NGO_Welcome_Email_Subject</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Welcome email subject</shortDescription>
+        <value>Welcome to Hope Foundation NGO</value>
+    </labels>
+    <labels>
+        <fullName>NGO_Welcome_Email_Body</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Welcome email body</shortDescription>
+        <value>Thank you for joining our donor community. Together we create lasting impact.</value>
+    </labels>
+    <labels>
+        <fullName>NGO_Campaign_Complete_Subject</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Campaign completion email subject</shortDescription>
+        <value>Campaign Goal Reached!</value>
+    </labels>
+    <labels>
+        <fullName>NGO_Campaign_Complete_Body</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Campaign completion email body</shortDescription>
+        <value>Congratulations! Your campaign has reached 100% of its fundraising goal.</value>
+    </labels>
+</CustomLabels>
